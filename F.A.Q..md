@@ -1,0 +1,2 @@
+## How do I stop the bot?
+Move the mouse into the upper most left-hand corner of the screen. Do it quickly and all the way and you'll trigger a fail-safe. You should get a pop-up notification to let you know you've successfully done so.
